@@ -30,7 +30,7 @@ database-notes/
 
 Folders are added when I start them, so some of the ones above don't exist yet.
 
-Each notes folder has a `notes.md`. Topics are explained in my own words with my own examples; anything beyond the source is marked "(my addition)".
+Each section folder has one `.md` file per topic, a `README.md` index and a `notes.md` quick view (summary + practice questions). Topics are explained in my own words with my own examples; anything beyond the source is marked "(my addition)".
 
 ## Branching
 
