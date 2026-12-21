@@ -6,7 +6,7 @@ My notes on database management: the theory behind every database, relational da
 |------|--------|--------|
 | DBMS concepts (theory) | [`dbms-concepts/`](dbms-concepts/) | GeeksforGeeks DBMS tutorial complete (11 sections) |
 | Relational (SQL) | [`relational/`](relational/) | GeeksforGeeks SQL (15 sections) and PostgreSQL (15 sections) tutorials complete |
-| Non-relational (NoSQL) | `non-relational/` | Not started |
+| Non-relational (NoSQL) | [`non-relational/`](non-relational/) | GeeksforGeeks NoSQL (8 sections) and MongoDB (13 sections) tutorials complete |
 | Comparisons | `comparisons/` | Not started |
 | Interview questions | `interview-questions/` | Not started |
 
@@ -50,3 +50,13 @@ Flow: topic branch → PR into `develop` → PR into `main`.
 createdb dbnotes
 psql dbnotes -f example.sql
 ```
+
+## Running the MongoDB examples
+
+Each ```javascript block in the NoSQL/MongoDB notes is a mongosh script that creates its own data:
+
+```bash
+mongosh "mongodb://127.0.0.1:27017/dbnotes" example.js
+```
+
+Blocks marked `// replset` (transactions, change streams) need a replica set; a one-node one is enough for practice.
