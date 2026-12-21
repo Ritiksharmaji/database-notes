@@ -5,7 +5,7 @@ My notes on database management: the theory behind every database, relational da
 | Area | Folder | Status |
 |------|--------|--------|
 | DBMS concepts (theory) | [`dbms-concepts/`](dbms-concepts/) | GeeksforGeeks DBMS tutorial complete (11 sections) |
-| Relational (SQL) | [`relational/`](relational/) | GeeksforGeeks SQL tutorial complete (15 sections) |
+| Relational (SQL) | [`relational/`](relational/) | GeeksforGeeks SQL (15 sections) and PostgreSQL (15 sections) tutorials complete |
 | Non-relational (NoSQL) | `non-relational/` | Not started |
 | Comparisons | `comparisons/` | Not started |
 | Interview questions | `interview-questions/` | Not started |
